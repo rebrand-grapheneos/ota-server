@@ -1,0 +1,19 @@
+{
+  "name": "ota-server",
+  "version": "1.0.0",
+  "description": "OTA update server",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "deploy": "node deploy.js"
+  },
+  "keywords": ["ota", "updates"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
